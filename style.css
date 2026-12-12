@@ -125,7 +125,19 @@ header {
 
 .hero {
     min-height: 570px;
-    background: #10263d;
+    background: 
+   
+background-image:
+    linear-gradient(
+        rgba(5, 18, 42, 0.75),
+        rgba(5, 18, 42, 0.80)
+    ),
+    url("hero-bg.jpg");
+
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
     color: white;
     display: flex;
     align-items: center;
